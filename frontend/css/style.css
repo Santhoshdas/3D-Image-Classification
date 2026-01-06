@@ -1,0 +1,23 @@
+body {
+background-color: #f4f6f8;
+font-family: Arial, sans-serif;
+}
+
+
+h1, h2 {
+color: #2c3e50;
+}
+
+
+.success {
+color: green;
+font-weight: bold;
+}
+
+
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
